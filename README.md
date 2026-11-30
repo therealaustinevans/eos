@@ -2,13 +2,14 @@
 
 The Energyscapes team's EOS workspace: Accountability Chart, weekly Scorecard, Rocks, To-Dos, Issues, Level 10 meetings, Headlines, V/TO, Processes (visual and written SOPs), 1-on-1 boards, Resources and Directory.
 
+**Short URL:** https://eos.energyscapes.com (branded launch page with the leaf favicon; forwards to the app)
 **Live app:** https://claude.ai/artifact/9uhsYEETwH1FviFLQdUF47 (private; shared from the page's Share menu)
 
 ## How it's built
 
 - `index.html` – the whole app: one HTML file with inline CSS and plain JavaScript, no framework and no build step.
 - `img/` – the white logo for the sidebar and the leaf mark.
-- `docs/` – a one-line redirect page for GitHub Pages, so a short URL can point at the live app.
+- `docs/` – the launch page served by GitHub Pages at eos.energyscapes.com (a Cloudflare CNAME to therealaustinevans.github.io, DNS only). It carries the leaf favicons and forwards to the live app.
 
 The page runs inside the claude.ai artifact runtime. Data lives in the artifact's shared database (`claude.use("db")`) and sign-in comes from `claude.use("user")`. Opened anywhere else, the page degrades to an offline copy with no data.
 
